@@ -14,5 +14,8 @@
     "argon2": "^0.44.0",
     "libsodium-wrappers": "^0.8.4",
     "libsodium-wrappers-sumo": "^0.8.4"
+  },
+  "devDependencies": {
+    "vitest": "^4.1.10"
   }
 }

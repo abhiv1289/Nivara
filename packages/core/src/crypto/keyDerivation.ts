@@ -13,7 +13,7 @@ export async function deriveKey(
         salt,
         sodium.crypto_pwhash_OPSLIMIT_MODERATE,
         sodium.crypto_pwhash_MEMLIMIT_MODERATE,
-        sodium.crypto_pwhash_ALG_ARGON2I13
+        sodium.crypto_pwhash_ALG_ARGON2ID13
     );
 
     return key;
